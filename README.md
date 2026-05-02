@@ -2,6 +2,8 @@
 
 This project is a Streamlit app that analyzes password strength using a simple rule-based checker plus an OpenAI-powered LLM evaluation.
 
+![Streamlit interface screenshot](Streamlit%20Interface.png)
+
 ## What it does
 
 - Provides a rule-based password strength score (Weak, Medium, Strong)
