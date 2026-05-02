@@ -61,4 +61,3 @@ Then open the local URL shown by Streamlit in your browser.
 
 - The LLM evaluation uses `gpt-4o-mini` by default in `llm_model.py`.
 - If you want to change the model, update the `model` parameter in `evaluate_password_llm`.
-- The project is designed for local use and does not include Hugging Face model dependencies.
